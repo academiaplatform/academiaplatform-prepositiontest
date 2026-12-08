@@ -1,0 +1,2099 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Preposition Exam | Academia Platform & Edu Bridge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-950: #090d1f;
+      --navy-900: #0f172a;
+      --indigo-900: #1e1b4b;
+      --indigo-800: #272463;
+      --indigo-700: #3730a3;
+      --indigo-600: #4338ca;
+      --gold-600: #b45309;
+      --gold-500: #d97706;
+      --amber-500: #f59e0b;
+      --amber-400: #fbbf24;
+      --amber-100: #fef3c7;
+      --amber-50: #fffbeb;
+      --bg-page: #f4f6fb;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-soft: #e2e8f0;
+      --success: #059669;
+      --success-bg: #ecfdf5;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-card: 0 10px 30px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+      --shadow-hero: 0 20px 40px -12px rgba(30, 27, 75, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .bn {
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .app-shell {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 14px 14px 48px;
+    }
+
+    /* Screens */
+    .screen {
+      display: none;
+      animation: fadeSlideUp 0.35s ease forwards;
+    }
+    .screen.active {
+      display: block;
+    }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero Banner (Cover Page) */
+    .hero-card {
+      background: linear-gradient(145deg, var(--navy-950) 0%, var(--indigo-900) 60%, #2c2574 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 24px 20px 26px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-hero);
+      margin-bottom: 18px;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 190px;
+      height: 190px;
+      background: radial-gradient(circle, rgba(251, 191, 36, 0.25) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      color: var(--amber-400);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .exam-title {
+      font-size: 1.85rem;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+
+    .exam-subtitle {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      margin-bottom: 18px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .meta-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .meta-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: rgba(245, 158, 11, 0.2);
+      color: var(--amber-400);
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .meta-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    .meta-value {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .quote-banner {
+      background: rgba(15, 23, 42, 0.55);
+      border-left: 3.5px solid var(--amber-400);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 12px 14px;
+      font-size: 0.94rem;
+      color: #f8fafc;
+      line-height: 1.65;
+    }
+
+    /* Soft Clean Card */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      box-shadow: var(--shadow-card);
+      margin-bottom: 16px;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--indigo-900);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    /* Form Controls */
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .form-input {
+      width: 100%;
+      height: 48px;
+      padding: 0 14px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.96rem;
+      color: var(--text-main);
+      background: #f8fafc;
+      transition: all 0.2s;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--indigo-600);
+      background: #ffffff;
+      box-shadow: 0 0 0 3.5px rgba(67, 56, 202, 0.12);
+    }
+
+    /* Alert Box */
+    .alert-box {
+      display: none;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .alert-box.error {
+      display: block;
+      background: var(--danger-bg);
+      color: var(--danger);
+      border: 1px solid #fecaca;
+    }
+    .alert-box.success {
+      display: block;
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid #a7f3d0;
+    }
+
+    /* Buttons */
+    .btn {
+      width: 100%;
+      min-height: 50px;
+      border: none;
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--indigo-900) 0%, var(--indigo-700) 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 20px -4px rgba(55, 48, 163, 0.45);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--indigo-800) 0%, var(--indigo-600) 100%);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--amber-500) 0%, var(--gold-500) 100%);
+      color: #090d1f;
+      box-shadow: 0 8px 20px -4px rgba(217, 119, 6, 0.4);
+    }
+    .btn-gold:hover {
+      background: linear-gradient(135deg, var(--amber-400) 0%, var(--amber-500) 100%);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--indigo-900);
+      border: 1.5px solid #cbd5e1;
+    }
+    .btn-outline:hover {
+      border-color: var(--indigo-600);
+      background: #f8fafc;
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 7px 13px;
+      font-size: 0.84rem;
+      border-radius: var(--radius-sm);
+      width: auto;
+    }
+
+    /* Sticky Exam Header */
+    .exam-sticky-bar {
+      position: sticky;
+      top: 8px;
+      z-index: 40;
+      background: rgba(15, 23, 42, 0.96);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 12px 15px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 25px rgba(9, 13, 31, 0.25);
+      border: 1px solid rgba(251, 191, 36, 0.25);
+    }
+
+    .exam-bar-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .student-chip {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 190px;
+    }
+
+    .timer-pill {
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid var(--amber-400);
+      color: var(--amber-400);
+      font-weight: 800;
+      font-size: 0.98rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .timer-pill.danger {
+      background: rgba(220, 38, 38, 0.25);
+      border-color: #f87171;
+      color: #fca5a5;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+
+    .progress-track {
+      height: 5px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      margin-top: 10px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--amber-500), var(--amber-400));
+      width: 4%;
+      transition: width 0.25s ease;
+    }
+
+    /* Collapsible Navigator */
+    .nav-accordion {
+      background: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .nav-accordion-header {
+      width: 100%;
+      background: #ffffff;
+      border: none;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--indigo-900);
+      cursor: pointer;
+    }
+
+    .nav-grid-body {
+      display: none;
+      padding: 12px 14px 16px;
+      border-top: 1px solid var(--border-soft);
+      background: #f8fafc;
+    }
+    .nav-grid-body.open {
+      display: block;
+    }
+
+    .nav-legend {
+      display: flex;
+      gap: 14px;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 4px;
+    }
+
+    .q-pills-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    .q-pill {
+      height: 38px;
+      border-radius: 9px;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      font-weight: 700;
+      font-size: 0.86rem;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .q-pill.answered {
+      background: var(--indigo-900);
+      border-color: var(--indigo-900);
+      color: #ffffff;
+    }
+    .q-pill.current {
+      border-color: var(--amber-500);
+      box-shadow: 0 0 0 2.5px rgba(245, 158, 11, 0.35);
+    }
+
+    /* Question Card */
+    .q-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .q-badge {
+      background: #eef2ff;
+      color: var(--indigo-700);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .clear-choice-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .q-text {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 18px;
+      line-height: 1.55;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .option-btn:hover {
+      border-color: var(--indigo-600);
+      background: #eef2ff;
+    }
+
+    .option-btn.selected {
+      background: var(--indigo-900);
+      border-color: var(--indigo-900);
+      color: #ffffff;
+      box-shadow: 0 6px 16px -4px rgba(30, 27, 75, 0.35);
+    }
+
+    .opt-letter {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: var(--indigo-900);
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .option-btn.selected .opt-letter {
+      background: var(--amber-400);
+      border-color: var(--amber-400);
+      color: var(--navy-950);
+    }
+
+    .exam-nav-footer {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .submit-exam-wrap {
+      margin-top: 14px;
+    }
+
+    /* Post-Submission Motivational Screen */
+    .motivation-hero {
+      background: linear-gradient(155deg, var(--navy-950), var(--indigo-900));
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 32px 22px;
+      text-align: center;
+      box-shadow: var(--shadow-hero);
+    }
+
+    .check-circle-anim {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: rgba(251, 191, 36, 0.16);
+      border: 2px solid var(--amber-400);
+      color: var(--amber-400);
+      font-size: 2rem;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 18px;
+    }
+
+    .motivation-quote-main {
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.7;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .sync-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    /* Course Advertisement Screen */
+    .promo-header {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--indigo-900) 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      margin-bottom: 16px;
+      border: 1.5px solid rgba(251, 191, 36, 0.35);
+      box-shadow: var(--shadow-hero);
+    }
+
+    .promo-headline {
+      font-size: 1.26rem;
+      font-weight: 800;
+      color: var(--amber-400);
+      line-height: 1.45;
+      margin-bottom: 8px;
+    }
+
+    .promo-sub {
+      font-size: 0.94rem;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    .promo-section-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--indigo-900);
+      margin: 14px 0 8px;
+    }
+
+    .promo-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    .promo-list li {
+      background: #f8fafc;
+      border: 1px solid var(--border-soft);
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      line-height: 1.5;
+    }
+
+    .fee-offer-box {
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1.5px solid var(--amber-500);
+      border-radius: var(--radius-md);
+      padding: 14px 15px;
+      margin-top: 14px;
+    }
+
+    .special-50-box {
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+      color: #ffffff;
+      border: 2px solid var(--amber-400);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-top: 14px;
+      box-shadow: 0 10px 24px -6px rgba(30, 27, 75, 0.4);
+    }
+
+    .special-50-box p {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--amber-400);
+      line-height: 1.6;
+    }
+
+    .warning-box {
+      background: #fef2f2;
+      border-left: 4px solid #dc2626;
+      border-top: 1px solid #fecaca;
+      border-right: 1px solid #fecaca;
+      border-bottom: 1px solid #fecaca;
+      color: #991b1b;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 12px 14px;
+      margin-top: 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .decision-box {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1.5px solid var(--border-soft);
+      text-align: center;
+    }
+
+    .decision-question {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--indigo-900);
+      margin-bottom: 14px;
+    }
+
+    .decision-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    /* Result Summary */
+    .coupon-banner {
+      display: none;
+      background: linear-gradient(135deg, #065f46 0%, #047857 100%);
+      color: #ffffff;
+      border: 1.5px solid #34d399;
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      box-shadow: 0 8px 20px -4px rgba(5, 150, 105, 0.35);
+    }
+
+    .score-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .stat-pill {
+      border-radius: var(--radius-md);
+      padding: 12px 8px;
+      text-align: center;
+      border: 1px solid var(--border-soft);
+    }
+    .stat-pill.correct { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+    .stat-pill.wrong { background: #fef2f2; border-color: #fecaca; color: #991b1b; }
+    .stat-pill.skipped { background: #f8fafc; border-color: #cbd5e1; color: #334155; }
+
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      display: block;
+    }
+    .stat-lbl {
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    /* Photocard Studio */
+    .photocard-preview-wrap {
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto 14px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 14px 32px rgba(9, 13, 31, 0.22);
+      border: 2px solid var(--amber-400);
+      touch-action: none;
+      cursor: grab;
+      background: var(--navy-950);
+    }
+    .photocard-preview-wrap:active {
+      cursor: grabbing;
+    }
+
+    #photocardCanvas {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .crop-controls {
+      background: #f8fafc;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+
+    .slider-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--indigo-900);
+      margin-top: 8px;
+    }
+
+    .slider-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--indigo-700);
+    }
+
+    /* Admin Locked Solve Sheet */
+    .locked-solve-box {
+      background: linear-gradient(145deg, #f8fafc, #eef2ff);
+      border: 1.5px dashed var(--indigo-600);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      text-align: center;
+    }
+
+    .review-item {
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 12px;
+      background: #ffffff;
+    }
+
+    .review-opt {
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-top: 6px;
+      border: 1px solid #e2e8f0;
+    }
+    .review-opt.is-correct {
+      background: #ecfdf5;
+      border-color: #10b981;
+      color: #065f46;
+      font-weight: 700;
+    }
+    .review-opt.is-wrong {
+      background: #fef2f2;
+      border-color: #ef4444;
+      color: #991b1b;
+      font-weight: 700;
+    }
+
+    .explanation-note {
+      margin-top: 10px;
+      background: #fffbeb;
+      border-left: 3px solid var(--amber-500);
+      padding: 8px 11px;
+      font-size: 0.84rem;
+      color: #78350f;
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 13, 31, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      overflow-y: auto;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 400px;
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+      animation: fadeSlideUp 0.25s ease;
+    }
+
+    @media print {
+      body * { visibility: hidden; }
+      #printableSolveArea, #printableSolveArea * { visibility: visible; }
+      #printableSolveArea {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-shell">
+
+  <!-- ==================== SCREEN 1: COVER & STUDENT INFO ==================== -->
+  <section id="screenCover" class="screen active">
+    <div class="hero-card">
+      <div class="hero-top-row">
+        <span class="brand-pill">🎓 Academia Platform &amp; Edu Bridge</span>
+      </div>
+      <h1 class="exam-title">Preposition</h1>
+      <p class="exam-subtitle bn">HSC English 2nd Paper • Live Interactive Assessment</p>
+
+      <div class="meta-grid">
+        <div class="meta-box">
+          <div class="meta-icon">🎯</div>
+          <div>
+            <div class="meta-label">Total Marks</div>
+            <div class="meta-value">25 Marks</div>
+          </div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-icon">⏱️</div>
+          <div>
+            <div class="meta-label">Duration</div>
+            <div class="meta-value">9 Min</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-banner bn">
+        “ধৈর্য ধরো এবং চেষ্টা চালিয়ে যাও; নদীর স্রোত যেমন পাথর কেটে পথ করে নেয়, তেমনি তোমার শ্রমও একদিন বাধা ডিঙাবে।”
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="card-title">Student Information</h2>
+      <p class="card-desc bn">পরীক্ষা শুরু করতে নিচে তোমার নাম, কলেজের নাম এবং মোবাইল নম্বর পূরণ করো।</p>
+
+      <div id="loginAlert" class="alert-box"></div>
+
+      <form id="loginForm" onsubmit="handleStartExam(event)">
+        <div class="form-group">
+          <label class="form-label" for="stuName">Full Name (শিক্ষার্থীর নাম) *</label>
+          <input type="text" id="stuName" class="form-input" placeholder="Enter your full name" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="stuCollege">College Name (কলেজের নাম) *</label>
+          <input type="text" id="stuCollege" class="form-input" placeholder="Enter your college name" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="stuMobile">Mobile Number (মোবাইল নম্বর) *</label>
+          <input type="tel" id="stuMobile" class="form-input" placeholder="e.g. 017XXXXXXXX" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+          Start Exam Now 🚀
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 2: EXAM INTERFACE ==================== -->
+  <section id="screenExam" class="screen">
+    <div class="exam-sticky-bar">
+      <div class="exam-bar-top">
+        <div>
+          <div style="font-size:0.72rem; color:#fbbf24; font-weight:700;">PREPOSITION • 25 MARKS</div>
+          <div class="student-chip" id="headerStudentName">Student</div>
+        </div>
+        <div class="timer-pill" id="timerBadge">
+          ⏳ <span id="timerDisplay">09:00</span>
+        </div>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="examProgressFill"></div>
+      </div>
+    </div>
+
+    <!-- Collapsible Question Navigator -->
+    <div class="nav-accordion">
+      <button type="button" class="nav-accordion-header" onclick="toggleNavigator()">
+        <span id="navSummaryText">🧭 Question Navigator (Answered: 0 / 25)</span>
+        <span id="navChevron">▼</span>
+      </button>
+      <div class="nav-grid-body" id="navGridBody">
+        <div class="nav-legend">
+          <span><i class="legend-dot" style="background:#1e1b4b;"></i>Answered</span>
+          <span><i class="legend-dot" style="background:#ffffff; border:1px solid #cbd5e1;"></i>Skipped / Unanswered</span>
+          <span><i class="legend-dot" style="background:#ffffff; border:2px solid #f59e0b;"></i>Current</span>
+        </div>
+        <div class="q-pills-grid" id="qPillsGrid"></div>
+      </div>
+    </div>
+
+    <!-- Current Question Card -->
+    <div class="card">
+      <div class="q-header-row">
+        <span class="q-badge" id="qNumberBadge">Question 1 of 25</span>
+        <button type="button" class="clear-choice-btn" id="clearChoiceBtn" onclick="clearCurrentAnswer()" style="display:none;">Clear Choice</button>
+      </div>
+
+      <div class="q-text" id="questionText">Loading question...</div>
+
+      <div class="options-list" id="optionsContainer"></div>
+
+      <div class="exam-nav-footer">
+        <button type="button" class="btn btn-outline" id="prevBtn" onclick="prevQuestion()">← Previous</button>
+        <button type="button" class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">Next / Skip →</button>
+      </div>
+
+      <div class="submit-exam-wrap">
+        <button type="button" class="btn btn-gold" onclick="confirmSubmitExam()">
+          ✅ Submit Exam
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 3: POST-SUBMISSION MOTIVATION ==================== -->
+  <section id="screenMotivation" class="screen">
+    <div class="motivation-hero">
+      <div class="check-circle-anim">✓</div>
+      <div style="font-size:0.82rem; letter-spacing:1px; text-transform:uppercase; color:#fbbf24; font-weight:800; margin-bottom:10px;">
+        Exam Submitted Successfully
+      </div>
+      <p class="motivation-quote-main bn">
+        “আজকের ক্ষুদ্র প্রচেষ্টা ও সততা আগামীদিনের উজ্জ্বল ভবিষ্যতের ভিত্তিপ্রস্তর স্থাপন করে।”
+      </p>
+      <div class="sync-badge" id="web3SyncStatus">
+        ⏳ Recording your result to Academia Platform...
+      </div>
+      <button type="button" class="btn btn-gold" onclick="goToPromoScreen()">
+        Next →
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 4: COURSE ADVERTISEMENT & SPECIAL OFFER ==================== -->
+  <section id="screenPromo" class="screen">
+    <div class="promo-header">
+      <div class="promo-headline bn">🔥 HSC 2027-এর পূর্ণাঙ্গ প্রস্তুতি এখন এক ব্যাচেই!</div>
+      <p class="promo-sub bn">
+        Academia Platform-এর <strong>Smart Test &amp; Suggestion Booster Batch 2027</strong>-এ রুটিন ধরে শেষ করো কমন ও মানবিক বিভাগের সব বিষয়ের সিলেবাস।
+      </p>
+    </div>
+
+    <div class="card bn">
+      <div class="promo-section-title">📚 কোর্স প্ল্যান:</div>
+      <ul class="promo-list">
+        <li>• <strong>বাংলা ১ম ও ২য় পত্র:</strong> ২৪টি এক্সাম (২০টি ডেইলি + ৩টি মডেল টেস্ট + ১টি ফাইনাল)</li>
+        <li>• <strong>ইংরেজি ১ম ও ২য় পত্র:</strong> ১৫টি এক্সাম (১২টি ডেইলি + ২টি মডেল টেস্ট + ১টি ফাইনাল)</li>
+        <li>• <strong>ICT:</strong> ৭টি এক্সাম (৬টি অধ্যায়ভিত্তিক + ১টি ফাইনাল)</li>
+        <li>• <strong>মানবিক গ্রুপ সাবজেক্ট (প্রতিটি বিষয়ে):</strong> ৬টি এক্সাম + ১টি পেপার ফাইনাল + পূর্ণাঙ্গ সাজেশন শিট</li>
+      </ul>
+
+      <div class="promo-section-title">✨ যা যা থাকছে:</div>
+      <ul class="promo-list">
+        <li>✅ এক্সামের আগে টপিকভিত্তিক সাজেশন শিট (যা পড়ে প্রস্তুতি নিয়ে এক্সাম দেবে)</li>
+        <li>✅ প্রতিটি এক্সামের পর সলভ শিট ও ডাউট সলভিং সেশন</li>
+        <li>✅ বোর্ড পরীক্ষার জন্য স্পেশাল ফাইনাল সাজেশন PDF</li>
+      </ul>
+
+      <div class="fee-offer-box">
+        <div style="font-weight:800; color:#92400e; font-size:0.98rem; margin-bottom:6px;">
+          💥 বিশেষ ভর্তি অফার (৫ ও ৬ ডিসেম্বর — ৪০% ছাড়!):
+        </div>
+        <div style="font-size:0.92rem; color:#1e293b; margin-bottom:5px;">
+          • <strong>বাংলা + ইংরেজি + ICT + মানবিক গ্রুপ সাবজেক্ট:</strong> <del>৯৯৯/-</del> টাকার কোর্স মাত্র <strong>৫৯৯ টাকায়!</strong>
+        </div>
+        <div style="font-size:0.92rem; color:#1e293b; margin-bottom:8px;">
+          • <strong>শুধু বাংলা + ইংরেজি + ICT:</strong> <del>৬৯৯/-</del> টাকার কোর্স মাত্র <strong>৪২০ টাকায়!</strong>
+        </div>
+        <div style="font-size:0.88rem; font-weight:700; color:#1e1b4b;">
+          📲 ভর্তি হতে: সরাসরি পেজে Inbox করো অথবা কল করো: <strong>01723-095921</strong>
+        </div>
+      </div>
+
+      <div class="special-50-box">
+        <p>
+          🎁 শুধু তোমার জন্য আজকে স্পেশাল ৫০% ডিসকাউন্ট! এছাড়াও আমাদের ফ্রি এক্সাম ব্যাচে থাকলেই পাচ্ছো ফ্ল্যাট ২০% ডিসকাউন্ট!
+        </p>
+      </div>
+
+      <div class="warning-box">
+        ⚠️ <strong>সতর্কতা:</strong> ডিসকাউন্ট অফারের সময় শেষ হয়ে গেলে পরবর্তীতে আর কেউ অফারে ভর্তি হতে পারবে না, তখন সম্পূর্ণ কোর্স ফি (Full Payment) দিয়েই ভর্তি হতে হবে।
+      </div>
+
+      <div class="decision-box">
+        <div class="decision-question">
+          তুমি কি এই ৫০% স্পেশাল ডিসকাউন্ট অফারে ভর্তি হতে চাও?
+        </div>
+        <div class="decision-btns">
+          <button type="button" class="btn btn-gold" onclick="handleOfferDecision(true)">Yes</button>
+          <button type="button" class="btn btn-outline" onclick="handleOfferDecision(false)">No</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SCREEN 5: RESULT SUMMARY, PHOTOCARD & ADMIN SOLVE SHEET ==================== -->
+  <section id="screenResult" class="screen">
+    <!-- Optional 50% Discount Confirmation Banner if Yes clicked -->
+    <div id="couponConfirmedBanner" class="coupon-banner bn">
+      🎉 <strong>অভিনন্দন! তোমার ৫০% স্পেশাল ডিসকাউন্ট কুপনটি অ্যাক্টিভ হয়েছে।</strong><br>
+      ভর্তি কনফার্ম করতে সরাসরি আমাদের ফেসবুক পেজে <strong>Inbox</strong> করো অথবা কল করো: <strong>01723-095921</strong>
+    </div>
+
+    <!-- Score Summary Card -->
+    <div class="card">
+      <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+        <div>
+          <span style="font-size:0.75rem; font-weight:800; color:var(--gold-600); text-transform:uppercase;">Exam Result Summary</span>
+          <h2 class="card-title" id="resStudentName">Student Name</h2>
+          <div style="font-size:0.86rem; color:var(--text-muted);" id="resCollegeName">College Name</div>
+        </div>
+        <div style="background:var(--indigo-900); color:#fbbf24; padding:10px 16px; border-radius:14px; text-align:center;">
+          <div style="font-size:0.7rem; text-transform:uppercase; color:#cbd5e1;">Obtained Score</div>
+          <div style="font-size:1.45rem; font-weight:800;" id="resBigScore">0 / 25</div>
+        </div>
+      </div>
+
+      <div class="score-stats-grid">
+        <div class="stat-pill correct">
+          <span class="stat-num" id="statCorrect">0</span>
+          <span class="stat-lbl">Correct</span>
+        </div>
+        <div class="stat-pill wrong">
+          <span class="stat-num" id="statWrong">0</span>
+          <span class="stat-lbl">Wrong</span>
+        </div>
+        <div class="stat-pill skipped">
+          <span class="stat-num" id="statSkipped">0</span>
+          <span class="stat-lbl">Skipped</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- FB Post 1080x1080 Photocard Generator -->
+    <div class="card">
+      <h3 class="card-title">📸 Result Photocard (1080×1080 FB Post)</h3>
+      <p class="card-desc bn">তোমার ছবি আপলোড করে জুম ও ড্র্যাগ করে ঠিকভাবে বসাও এবং HD ফটোকার্ড ডাউনলোড করে ফেসবুকে শেয়ার করো।</p>
+
+      <div class="photocard-preview-wrap" id="photocardDragArea" title="Drag image to adjust position">
+        <canvas id="photocardCanvas" width="1080" height="1080"></canvas>
+      </div>
+
+      <div class="crop-controls">
+        <label class="btn btn-outline btn-sm" style="width:100%; cursor:pointer;">
+          🖼️ Upload Your Photo (ছবি সিলেক্ট করো)
+          <input type="file" id="photoUploadInput" accept="image/*" style="display:none;" onchange="handlePhotoUpload(event)" />
+        </label>
+
+        <div id="cropSlidersArea" style="display:none; margin-top:8px;">
+          <div style="font-size:0.78rem; color:var(--text-muted); text-align:center;">
+            💡 ছবির উপর আঙুল/মাউস দিয়ে ড্র্যাগ করে পজিশন ঠিক করো
+          </div>
+          <div class="slider-row">
+            <span>Zoom:</span>
+            <input type="range" id="zoomSlider" min="0.5" max="3" step="0.02" value="1" oninput="updatePhotoTransform()" />
+            <button type="button" class="btn btn-outline btn-sm" onclick="resetPhotoTransform()">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-gold" onclick="downloadPhotocardPNG()">
+        ⬇️ Save / Download HD Photocard (PNG)
+      </button>
+    </div>
+
+    <!-- Admin-Only Solve Sheet Lock -->
+    <div class="card" id="printableSolveArea">
+      <h3 class="card-title">📑 Answer &amp; Explanation Solve Sheet</h3>
+
+      <div id="solveLockedView" class="locked-solve-box no-print">
+        <div style="font-size:2rem; margin-bottom:6px;">🔒</div>
+        <div style="font-weight:800; color:var(--indigo-900); margin-bottom:4px;" class="bn">
+          আজকে কোনো সলিউশন দেখানো হবে না
+        </div>
+        <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:14px;" class="bn">
+          শুধুমাত্র Admin পাসওয়ার্ড দিয়ে Solve Sheet আনলক ও ডাউনলোড করতে পারবেন।
+        </p>
+        <div style="max-width:300px; margin:0 auto;">
+          <input type="password" id="solveAdminPassInput" class="form-input" placeholder="Enter Admin Password" style="text-align:center; margin-bottom:10px;" />
+          <button type="button" class="btn btn-primary btn-sm" style="width:100%;" onclick="unlockSolveSheet()">
+            🔓 Unlock &amp; View Solve Sheet
+          </button>
+        </div>
+        <div id="solveLockError" style="color:var(--danger); font-size:0.82rem; font-weight:700; margin-top:8px;"></div>
+      </div>
+
+      <div id="solveUnlockedView" style="display:none;">
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px;" class="no-print">
+          <button type="button" class="btn btn-gold btn-sm" onclick="downloadSolveSheetFile()">
+            ⬇️ Download Solve Sheet (HTML)
+          </button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="window.print()">
+            🖨️ Print / Save PDF
+          </button>
+        </div>
+        <div id="reviewQuestionsContainer"></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ==================== MODAL: SUBMIT CONFIRMATION ==================== -->
+<div id="confirmSubmitModal" class="modal-backdrop">
+  <div class="modal-card" style="text-align:center;">
+    <div style="font-size:2.2rem; margin-bottom:8px;">📋</div>
+    <h3 class="card-title" style="justify-content:center;">Submit Your Exam?</h3>
+    <p id="submitSummaryText" style="font-size:0.92rem; color:var(--text-muted); margin-bottom:18px;"></p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+      <button type="button" class="btn btn-outline" onclick="closeModal('confirmSubmitModal')">Review Again</button>
+      <button type="button" class="btn btn-gold" onclick="finalizeExamSubmission()">Confirm Submit</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  /* =========================================================================
+     CONFIG & QUESTION BANK (All 25 Questions)
+  ========================================================================= */
+  const ADMIN_PIN = "462017";
+  const WEB3FORMS_KEY = "24d19148-838a-4d53-8dad-00cd0a658f13";
+  const EXAM_TOPIC = "Preposition";
+  const EXAM_DURATION_SECONDS = 9 * 60; // 9 Minutes
+
+  const QUESTIONS = [
+    {
+      id: 1,
+      q: "He is senior ___ me.",
+      options: ["than", "to", "from", "of"],
+      answer: 1,
+      explanation: "Latin comparative adjectives ending in '-ior' (senior, junior, superior, inferior, prior) take 'to' instead of 'than'."
+    },
+    {
+      id: 2,
+      q: "She is suffering ___ fever.",
+      options: ["from", "with", "by", "of"],
+      answer: 0,
+      explanation: "'Suffer from' is used before a disease or physical illness (e.g., suffer from fever)."
+    },
+    {
+      id: 3,
+      q: "The meeting was put ___ due to rain.",
+      options: ["on", "off", "out", "away"],
+      answer: 1,
+      explanation: "'Put off' is an appropriate phrasal verb meaning to postpone or delay."
+    },
+    {
+      id: 4,
+      q: "He died ___ cholera.",
+      options: ["from", "by", "of", "with"],
+      answer: 2,
+      explanation: "'Die of' is used when a person dies directly from a disease like cholera or cancer."
+    },
+    {
+      id: 5,
+      q: "Bangladesh is rich ___ natural resources.",
+      options: ["of", "with", "in", "by"],
+      answer: 2,
+      explanation: "'Rich in' means having an abundant supply of something."
+    },
+    {
+      id: 6,
+      q: "I am fond ___ music.",
+      options: ["of", "in", "at", "for"],
+      answer: 0,
+      explanation: "'Fond of' is a fixed prepositional phrase meaning having a liking or affection for."
+    },
+    {
+      id: 7,
+      q: "He is addicted ___ drugs.",
+      options: ["with", "to", "in", "of"],
+      answer: 1,
+      explanation: "'Addicted to' expresses dependency on a harmful habit or substance."
+    },
+    {
+      id: 8,
+      q: "The boy is afraid ___ dogs.",
+      options: ["from", "with", "of", "at"],
+      answer: 2,
+      explanation: "'Afraid of' means feeling fear or anxiety about something or someone."
+    },
+    {
+      id: 9,
+      q: "She was absent ___ the class.",
+      options: ["in", "at", "of", "from"],
+      answer: 3,
+      explanation: "'Absent from' is the correct preposition to indicate non-attendance."
+    },
+    {
+      id: 10,
+      q: "He is good ___ mathematics.",
+      options: ["at", "in", "of", "on"],
+      answer: 0,
+      explanation: "'Good at' indicates skill or proficiency in a subject or activity."
+    },
+    {
+      id: 11,
+      q: "The company is on the verge ___ collapse.",
+      options: ["in", "of", "to", "at"],
+      answer: 1,
+      explanation: "'On the verge of' is an idiom meaning very close to experiencing something."
+    },
+    {
+      id: 12,
+      q: "We should abide ___ the rules.",
+      options: ["with", "to", "by", "in"],
+      answer: 2,
+      explanation: "'Abide by' means to obey or follow a rule, law, or agreement."
+    },
+    {
+      id: 13,
+      q: "He congratulated me ___ my success.",
+      options: ["for", "on", "at", "with"],
+      answer: 1,
+      explanation: "The standard collocation is 'congratulate someone on something'."
+    },
+    {
+      id: 14,
+      q: "He was charged ___ murder.",
+      options: ["of", "for", "with", "in"],
+      answer: 2,
+      explanation: "'Charged with' means formally accused of a crime or offense."
+    },
+    {
+      id: 15,
+      q: "She is married ___ a doctor.",
+      options: ["with", "to", "by", "from"],
+      answer: 1,
+      explanation: "In passive/stative usage, 'married to' is grammatically correct (not 'with')."
+    },
+    {
+      id: 16,
+      q: "He is indifferent ___ his duty.",
+      options: ["of", "in", "at", "to"],
+      answer: 3,
+      explanation: "'Indifferent to' means unconcerned or lacking interest in something."
+    },
+    {
+      id: 17,
+      q: "I am ashamed ___ my conduct.",
+      options: ["of", "for", "at", "with"],
+      answer: 0,
+      explanation: "'Ashamed of' expresses guilt or embarrassment about one's behavior."
+    },
+    {
+      id: 18,
+      q: "He insisted ___ going there.",
+      options: ["in", "at", "on", "to"],
+      answer: 2,
+      explanation: "'Insist on' (+ gerund/noun) means to demand forcefully."
+    },
+    {
+      id: 19,
+      q: "The property was divided ___ the three brothers.",
+      options: ["between", "among", "with", "to"],
+      answer: 1,
+      explanation: "'Among' is used when dividing something among more than two people ('three brothers')."
+    },
+    {
+      id: 20,
+      q: "She is jealous ___ her friend.",
+      options: ["of", "with", "at", "to"],
+      answer: 0,
+      explanation: "'Jealous of' means feeling envy toward someone."
+    },
+    {
+      id: 21,
+      q: "He is deaf ___ my advice.",
+      options: ["of", "at", "to", "with"],
+      answer: 2,
+      explanation: "'Deaf to' means refusing to listen to or heed advice."
+    },
+    {
+      id: 22,
+      q: "This book is different ___ that one.",
+      options: ["than", "to", "with", "from"],
+      answer: 3,
+      explanation: "'Different from' is the standard comparative preposition."
+    },
+    {
+      id: 23,
+      q: "He apologized ___ me for his mistake.",
+      options: ["to", "with", "at", "from"],
+      answer: 0,
+      explanation: "We 'apologize to' a person 'for' a mistake."
+    },
+    {
+      id: 24,
+      q: "I have been living here ___ 2015.",
+      options: ["for", "from", "since", "in"],
+      answer: 2,
+      explanation: "'Since' is used with a specific starting point in time (2015)."
+    },
+    {
+      id: 25,
+      q: "He has been ill ___ three days.",
+      options: ["since", "for", "from", "by"],
+      answer: 1,
+      explanation: "'For' is used before a duration or period of time ('three days')."
+    }
+  ];
+
+  /* =========================================================================
+     APP STATE
+  ========================================================================= */
+  let currentStudent = null;
+  let currentQuestionIndex = 0;
+  let userAnswers = new Array(QUESTIONS.length).fill(null);
+  let remainingSeconds = EXAM_DURATION_SECONDS;
+  let timerInterval = null;
+  let examSubmitted = false;
+  let examScoreSummary = { correct: 0, wrong: 0, skipped: 25, total: 25 };
+
+  // Photocard State
+  let uploadedImageObj = null;
+  let photoZoom = 1;
+  let photoOffsetX = 0;
+  let photoOffsetY = 0;
+  let isDraggingPhoto = false;
+  let dragStartX = 0;
+  let dragStartY = 0;
+
+  /* =========================================================================
+     UI HELPERS
+  ========================================================================= */
+  function showScreen(screenId) {
+    document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+    document.getElementById(screenId).classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function showAlert(elId, type, msg) {
+    const el = document.getElementById(elId);
+    el.className = "alert-box " + type;
+    el.textContent = msg;
+  }
+
+  function openModal(id) {
+    document.getElementById(id).classList.add("open");
+  }
+
+  function closeModal(id) {
+    document.getElementById(id).classList.remove("open");
+  }
+
+  /* =========================================================================
+     START EXAM (OPEN FOR ALL STUDENTS)
+  ========================================================================= */
+  function handleStartExam(e) {
+    e.preventDefault();
+    const name = document.getElementById("stuName").value.trim();
+    const college = document.getElementById("stuCollege").value.trim();
+    const mobile = document.getElementById("stuMobile").value.trim();
+
+    if (!name || !college || !mobile) {
+      showAlert("loginAlert", "error", "⚠️ দয়া করে তোমার নাম, কলেজের নাম এবং মোবাইল নম্বর সঠিকভাবে পূরণ করো।");
+      return;
+    }
+
+    currentStudent = { name, college, mobile };
+    document.getElementById("headerStudentName").textContent = name;
+    initExam();
+    showScreen("screenExam");
+  }
+
+  /* =========================================================================
+     EXAM ENGINE (25 MCQs, 9 Min Timer, Collapsible Navigator)
+  ========================================================================= */
+  function initExam() {
+    currentQuestionIndex = 0;
+    userAnswers = new Array(QUESTIONS.length).fill(null);
+    remainingSeconds = EXAM_DURATION_SECONDS;
+    examSubmitted = false;
+
+    buildNavigatorPills();
+    renderQuestion();
+    startTimer();
+  }
+
+  function startTimer() {
+    clearInterval(timerInterval);
+    updateTimerDisplay();
+    timerInterval = setInterval(() => {
+      remainingSeconds--;
+      updateTimerDisplay();
+      if (remainingSeconds <= 0) {
+        clearInterval(timerInterval);
+        finalizeExamSubmission(true);
+      }
+    }, 1000);
+  }
+
+  function updateTimerDisplay() {
+    const mins = Math.floor(Math.max(0, remainingSeconds) / 60);
+    const secs = Math.max(0, remainingSeconds) % 60;
+    document.getElementById("timerDisplay").textContent =
+      `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+
+    const badge = document.getElementById("timerBadge");
+    if (remainingSeconds <= 60) {
+      badge.classList.add("danger");
+    } else {
+      badge.classList.remove("danger");
+    }
+  }
+
+  function toggleNavigator() {
+    const body = document.getElementById("navGridBody");
+    const chev = document.getElementById("navChevron");
+    const isOpen = body.classList.toggle("open");
+    chev.textContent = isOpen ? "▲" : "▼";
+  }
+
+  function buildNavigatorPills() {
+    const grid = document.getElementById("qPillsGrid");
+    grid.innerHTML = QUESTIONS.map((_, idx) => `
+      <button type="button" class="q-pill" id="qPill_${idx}" onclick="jumpToQuestion(${idx})">
+        ${idx + 1}
+      </button>
+    `).join("");
+  }
+
+  function updateNavigatorState() {
+    const answeredCount = userAnswers.filter(a => a !== null).length;
+    document.getElementById("navSummaryText").textContent =
+      `🧭 Question Navigator (Answered: ${answeredCount} / ${QUESTIONS.length})`;
+
+    const pct = ((currentQuestionIndex + 1) / QUESTIONS.length) * 100;
+    document.getElementById("examProgressFill").style.width = `${pct}%`;
+
+    QUESTIONS.forEach((_, idx) => {
+      const pill = document.getElementById(`qPill_${idx}`);
+      if (!pill) return;
+      pill.classList.toggle("answered", userAnswers[idx] !== null);
+      pill.classList.toggle("current", idx === currentQuestionIndex);
+    });
+  }
+
+  function jumpToQuestion(idx) {
+    currentQuestionIndex = idx;
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    const qObj = QUESTIONS[currentQuestionIndex];
+    const letters = ["A", "B", "C", "D"];
+
+    document.getElementById("qNumberBadge").textContent =
+      `Question ${currentQuestionIndex + 1} of ${QUESTIONS.length}`;
+    document.getElementById("questionText").textContent =
+      `${currentQuestionIndex + 1}. ${qObj.q}`;
+
+    const selectedOpt = userAnswers[currentQuestionIndex];
+    document.getElementById("clearChoiceBtn").style.display =
+      selectedOpt !== null ? "inline-block" : "none";
+
+    const container = document.getElementById("optionsContainer");
+    container.innerHTML = qObj.options.map((optText, i) => `
+      <button type="button" class="option-btn ${selectedOpt === i ? "selected" : ""}" onclick="selectOption(${i})">
+        <span class="opt-letter">${letters[i]}</span>
+        <span>${escapeHtml(optText)}</span>
+      </button>
+    `).join("");
+
+    document.getElementById("prevBtn").disabled = currentQuestionIndex === 0;
+    document.getElementById("prevBtn").style.opacity = currentQuestionIndex === 0 ? "0.5" : "1";
+
+    const nextBtn = document.getElementById("nextBtn");
+    if (currentQuestionIndex === QUESTIONS.length - 1) {
+      nextBtn.textContent = "Review Q1 →";
+    } else {
+      nextBtn.textContent = selectedOpt !== null ? "Next →" : "Skip / Next →";
+    }
+
+    updateNavigatorState();
+  }
+
+  function selectOption(optIndex) {
+    userAnswers[currentQuestionIndex] = optIndex;
+    renderQuestion();
+  }
+
+  function clearCurrentAnswer() {
+    userAnswers[currentQuestionIndex] = null;
+    renderQuestion();
+  }
+
+  function prevQuestion() {
+    if (currentQuestionIndex > 0) {
+      currentQuestionIndex--;
+      renderQuestion();
+    }
+  }
+
+  function nextQuestion() {
+    if (currentQuestionIndex < QUESTIONS.length - 1) {
+      currentQuestionIndex++;
+    } else {
+      currentQuestionIndex = 0;
+    }
+    renderQuestion();
+  }
+
+  function confirmSubmitExam() {
+    const answered = userAnswers.filter(a => a !== null).length;
+    const skipped = QUESTIONS.length - answered;
+    document.getElementById("submitSummaryText").textContent =
+      `You have answered ${answered} out of ${QUESTIONS.length} questions (${skipped} skipped). Are you sure you want to submit now?`;
+    openModal("confirmSubmitModal");
+  }
+
+  /* =========================================================================
+     POST-SUBMISSION MOTIVATION & WEB3FORMS AUTO-SUBMIT
+  ========================================================================= */
+  async function finalizeExamSubmission(isAutoTimeout = false) {
+    if (examSubmitted) return;
+    examSubmitted = true;
+    clearInterval(timerInterval);
+    closeModal("confirmSubmitModal");
+
+    let correct = 0;
+    let wrong = 0;
+    let skipped = 0;
+
+    QUESTIONS.forEach((q, i) => {
+      if (userAnswers[i] === null) {
+        skipped++;
+      } else if (userAnswers[i] === q.answer) {
+        correct++;
+      } else {
+        wrong++;
+      }
+    });
+
+    examScoreSummary = { correct, wrong, skipped, total: QUESTIONS.length };
+
+    showScreen("screenMotivation");
+
+    const statusEl = document.getElementById("web3SyncStatus");
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          subject: `Preposition Exam Result: ${currentStudent.name} (${correct}/${QUESTIONS.length})`,
+          from_name: "Academia Platform Exam System",
+          Student_Name: currentStudent.name,
+          College_Name: currentStudent.college,
+          Mobile_Number: currentStudent.mobile,
+          Exam_Topic: EXAM_TOPIC,
+          Obtained_Score: `${correct} / ${QUESTIONS.length}`,
+          Correct_Answers: correct,
+          Wrong_Answers: wrong,
+          Skipped_Questions: skipped,
+          Submission_Type: isAutoTimeout ? "Auto Time-Up Submit" : "Manual Submit"
+        })
+      });
+      const data = await response.json();
+      if (data.success) {
+        statusEl.textContent = "✅ Result recorded to Academia Platform";
+      } else {
+        statusEl.textContent = "✅ Exam completed & saved";
+      }
+    } catch (err) {
+      statusEl.textContent = "✅ Exam completed & saved locally";
+    }
+  }
+
+  function goToPromoScreen() {
+    showScreen("screenPromo");
+  }
+
+  /* =========================================================================
+     OFFER DECISION (NO WHATSAPP REDIRECT)
+  ========================================================================= */
+  function handleOfferDecision(wantsOffer) {
+    const couponBanner = document.getElementById("couponConfirmedBanner");
+    if (wantsOffer) {
+      couponBanner.style.display = "block";
+    } else {
+      couponBanner.style.display = "none";
+    }
+    prepareAndShowResultScreen();
+  }
+
+  /* =========================================================================
+     RESULT SCREEN & 1080x1080 FB POST PHOTOCARD GENERATOR
+  ========================================================================= */
+  function prepareAndShowResultScreen() {
+    document.getElementById("resStudentName").textContent = currentStudent.name;
+    document.getElementById("resCollegeName").textContent = currentStudent.college;
+    document.getElementById("resBigScore").textContent =
+      `${examScoreSummary.correct} / ${examScoreSummary.total}`;
+
+    document.getElementById("statCorrect").textContent = examScoreSummary.correct;
+    document.getElementById("statWrong").textContent = examScoreSummary.wrong;
+    document.getElementById("statSkipped").textContent = examScoreSummary.skipped;
+
+    showScreen("screenResult");
+    initPhotocardInteractions();
+    renderPhotocardCanvas();
+  }
+
+  function handlePhotoUpload(e) {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+
+    const reader = new FileReader();
+    reader.onload = function (ev) {
+      const img = new Image();
+      img.onload = function () {
+        uploadedImageObj = img;
+        photoZoom = 1;
+        photoOffsetX = 0;
+        photoOffsetY = 0;
+        document.getElementById("zoomSlider").value = "1";
+        document.getElementById("cropSlidersArea").style.display = "block";
+        renderPhotocardCanvas();
+      };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function updatePhotoTransform() {
+    photoZoom = parseFloat(document.getElementById("zoomSlider").value) || 1;
+    renderPhotocardCanvas();
+  }
+
+  function resetPhotoTransform() {
+    photoZoom = 1;
+    photoOffsetX = 0;
+    photoOffsetY = 0;
+    document.getElementById("zoomSlider").value = "1";
+    renderPhotocardCanvas();
+  }
+
+  function initPhotocardInteractions() {
+    const wrap = document.getElementById("photocardDragArea");
+    if (wrap.dataset.bound === "1") return;
+    wrap.dataset.bound = "1";
+
+    const getCoords = (e) => {
+      if (e.touches && e.touches.length > 0) {
+        return { x: e.touches[0].clientX, y: e.touches[0].clientY };
+      }
+      return { x: e.clientX, y: e.clientY };
+    };
+
+    const onStart = (e) => {
+      if (!uploadedImageObj) return;
+      isDraggingPhoto = true;
+      const pt = getCoords(e);
+      dragStartX = pt.x - photoOffsetX;
+      dragStartY = pt.y - photoOffsetY;
+    };
+
+    const onMove = (e) => {
+      if (!isDraggingPhoto || !uploadedImageObj) return;
+      e.preventDefault();
+      const pt = getCoords(e);
+      const scaleFactor = 1080 / wrap.clientWidth;
+      photoOffsetX = (pt.x - dragStartX) * (scaleFactor * 0.55);
+      photoOffsetY = (pt.y - dragStartY) * (scaleFactor * 0.55);
+      renderPhotocardCanvas();
+    };
+
+    const onEnd = () => {
+      isDraggingPhoto = false;
+    };
+
+    wrap.addEventListener("mousedown", onStart);
+    window.addEventListener("mousemove", onMove);
+    window.addEventListener("mouseup", onEnd);
+
+    wrap.addEventListener("touchstart", onStart, { passive: false });
+    wrap.addEventListener("touchmove", onMove, { passive: false });
+    window.addEventListener("touchend", onEnd);
+  }
+
+  function renderPhotocardCanvas() {
+    const canvas = document.getElementById("photocardCanvas");
+    const ctx = canvas.getContext("2d");
+    const W = 1080;
+    const H = 1080;
+
+    ctx.clearRect(0, 0, W, H);
+
+    // 1. Deep Indigo / Midnight Navy Background
+    const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+    bgGrad.addColorStop(0, "#080c1d");
+    bgGrad.addColorStop(0.52, "#171442");
+    bgGrad.addColorStop(1, "#0d132e");
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle decorative radial glow
+    const glowTop = ctx.createRadialGradient(540, 220, 30, 540, 220, 480);
+    glowTop.addColorStop(0, "rgba(251, 191, 36, 0.16)");
+    glowTop.addColorStop(1, "rgba(251, 191, 36, 0)");
+    ctx.fillStyle = glowTop;
+    ctx.fillRect(0, 0, W, H);
+
+    // Outer Gold Double Border Frame
+    ctx.strokeStyle = "rgba(251, 191, 36, 0.55)";
+    ctx.lineWidth = 4;
+    ctx.strokeRect(32, 32, W - 64, H - 64);
+
+    ctx.strokeStyle = "rgba(251, 191, 36, 0.2)";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(46, 46, W - 92, H - 92);
+
+    // 2. Top Page Name: "Academia Platform & Edu Bridge"
+    ctx.fillStyle = "rgba(251, 191, 36, 0.14)";
+    roundRect(ctx, 180, 74, 720, 66, 33, true, false);
+    ctx.strokeStyle = "rgba(251, 191, 36, 0.65)";
+    ctx.lineWidth = 2;
+    roundRect(ctx, 180, 74, 720, 66, 33, false, true);
+
+    ctx.fillStyle = "#fbbf24";
+    ctx.font = "800 32px 'Plus Jakarta Sans', sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("Academia Platform & Edu Bridge", W / 2, 108);
+
+    // 3. Large Circular Student Photo
+    const cx = W / 2;
+    const cy = 365;
+    const radius = 175;
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius + 16, 0, Math.PI * 2);
+    ctx.strokeStyle = "rgba(251, 191, 36, 0.35)";
+    ctx.lineWidth = 4;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius + 7, 0, Math.PI * 2);
+    ctx.strokeStyle = "#fbbf24";
+    ctx.lineWidth = 7;
+    ctx.stroke();
+    ctx.restore();
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+    ctx.closePath();
+    ctx.clip();
+
+    ctx.fillStyle = "#1e1b4b";
+    ctx.fillRect(cx - radius, cy - radius, radius * 2, radius * 2);
+
+    if (uploadedImageObj) {
+      const imgW = uploadedImageObj.width;
+      const imgH = uploadedImageObj.height;
+      const baseScale = Math.max((radius * 2) / imgW, (radius * 2) / imgH);
+      const finalScale = baseScale * photoZoom;
+      const drawW = imgW * finalScale;
+      const drawH = imgH * finalScale;
+      const drawX = cx - drawW / 2 + photoOffsetX;
+      const drawY = cy - drawH / 2 + photoOffsetY;
+      ctx.drawImage(uploadedImageObj, drawX, drawY, drawW, drawH);
+    } else {
+      const initials = (currentStudent?.name || "S")
+        .split(" ")
+        .map(p => p[0])
+        .slice(0, 2)
+        .join("")
+        .toUpperCase();
+      ctx.fillStyle = "#fbbf24";
+      ctx.font = "800 110px 'Plus Jakarta Sans', sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText(initials, cx, cy + 4);
+    }
+    ctx.restore();
+
+    // 4. Below the Circle: Name, College Name, Topic Name, Obtained Score
+    const stuName = currentStudent?.name || "Student Name";
+    const stuCollege = currentStudent?.college || "College Name";
+    const scoreText = `${examScoreSummary.correct} / ${examScoreSummary.total}`;
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 48px 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(truncateCanvasText(ctx, stuName, 880), W / 2, 615);
+
+    ctx.fillStyle = "#cbd5e1";
+    ctx.font = "600 30px 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif";
+    ctx.fillText(truncateCanvasText(ctx, stuCollege, 880), W / 2, 672);
+
+    ctx.fillStyle = "rgba(255, 255, 255, 0.07)";
+    roundRect(ctx, 130, 725, 820, 175, 24, true, false);
+    ctx.strokeStyle = "rgba(251, 191, 36, 0.45)";
+    ctx.lineWidth = 2.5;
+    roundRect(ctx, 130, 725, 820, 175, 24, false, true);
+
+    ctx.beginPath();
+    ctx.moveTo(W / 2, 748);
+    ctx.lineTo(W / 2, 878);
+    ctx.strokeStyle = "rgba(255, 255, 255, 0.18)";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "700 22px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("TOPIC NAME", 335, 772);
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 40px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText(EXAM_TOPIC, 335, 832);
+
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "700 22px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("OBTAINED SCORE", 745, 772);
+
+    ctx.fillStyle = "#fbbf24";
+    ctx.font = "800 46px 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText(scoreText, 745, 832);
+
+    // 5. Bottom CTA Footer
+    ctx.fillStyle = "#fbbf24";
+    roundRect(ctx, 80, 946, 920, 68, 18, true, false);
+
+    ctx.fillStyle = "#090d1f";
+    ctx.font = "700 30px 'Hind Siliguri', 'Plus Jakarta Sans', sans-serif";
+    ctx.fillText("প্রতিদিন ফ্রী এক্সাম দিতে Academia platform পেজে মেসেজ দাও", W / 2, 982);
+  }
+
+  function roundRect(ctx, x, y, w, h, r, fill, stroke) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+    if (fill) ctx.fill();
+    if (stroke) ctx.stroke();
+  }
+
+  function truncateCanvasText(ctx, text, maxWidth) {
+    if (ctx.measureText(text).width <= maxWidth) return text;
+    let trimmed = text;
+    while (trimmed.length > 0 && ctx.measureText(trimmed + "...").width > maxWidth) {
+      trimmed = trimmed.slice(0, -1);
+    }
+    return trimmed + "...";
+  }
+
+  function downloadPhotocardPNG() {
+    const canvas = document.getElementById("photocardCanvas");
+    const link = document.createElement("a");
+    const safeName = (currentStudent?.name || "Student").replace(/[^a-zA-Z0-9_-]/g, "_");
+    link.download = `Academia_Platform_${EXAM_TOPIC}_${safeName}.png`;
+    link.href = canvas.toDataURL("image/png", 1.0);
+    link.click();
+  }
+
+  /* =========================================================================
+     ADMIN-LOCKED SOLVE SHEET (Password: 462017)
+  ========================================================================= */
+  function unlockSolveSheet() {
+    const entered = document.getElementById("solveAdminPassInput").value.trim();
+    const errEl = document.getElementById("solveLockError");
+
+    if (entered !== ADMIN_PIN) {
+      errEl.textContent = "❌ ভুল পাসওয়ার্ড! শুধুমাত্র Admin ('462017') সলভ শিট আনলক ও ডাউনলোড করতে পারবেন।";
+      return;
+    }
+
+    errEl.textContent = "";
+    document.getElementById("solveLockedView").style.display = "none";
+    document.getElementById("solveUnlockedView").style.display = "block";
+    renderReviewQuestions();
+  }
+
+  function renderReviewQuestions() {
+    const letters = ["A", "B", "C", "D"];
+    const container = document.getElementById("reviewQuestionsContainer");
+
+    container.innerHTML = QUESTIONS.map((qObj, idx) => {
+      const userChoice = userAnswers[idx];
+      const statusBadge =
+        userChoice === null
+          ? `<span style="color:#64748b; font-size:0.78rem; font-weight:700;">⚪ Skipped</span>`
+          : userChoice === qObj.answer
+          ? `<span style="color:#059669; font-size:0.78rem; font-weight:700;">✅ Correct</span>`
+          : `<span style="color:#dc2626; font-size:0.78rem; font-weight:700;">❌ Wrong</span>`;
+
+      const optsHtml = qObj.options.map((opt, oIdx) => {
+        let cls = "review-opt";
+        let tag = "";
+        if (oIdx === qObj.answer) {
+          cls += " is-correct";
+          tag = " ✓ (Correct Answer)";
+        } else if (userChoice === oIdx && userChoice !== qObj.answer) {
+          cls += " is-wrong";
+          tag = " ✗ (Your Answer)";
+        }
+        return `<div class="${cls}"><strong>(${letters[oIdx]})</strong> ${escapeHtml(opt)}${tag}</div>`;
+      }).join("");
+
+      return `
+        <div class="review-item">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">
+            <strong style="color:var(--indigo-900);">Q${idx + 1}. ${escapeHtml(qObj.q)}</strong>
+            ${statusBadge}
+          </div>
+          ${optsHtml}
+          <div class="explanation-note">
+            <strong>💡 Explanation:</strong> ${escapeHtml(qObj.explanation)}
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function downloadSolveSheetFile() {
+    const letters = ["A", "B", "C", "D"];
+    const itemsHtml = QUESTIONS.map((q, idx) => `
+      <div style="border:1px solid #cbd5e1; border-radius:10px; padding:14px; margin-bottom:12px;">
+        <div style="font-weight:700; font-size:16px; color:#1e1b4b; margin-bottom:6px;">
+          ${idx + 1}. ${escapeHtml(q.q)}
+        </div>
+        <div style="font-size:14px; margin-bottom:6px;">
+          ${q.options.map((o, i) => `
+            <span style="display:inline-block; margin-right:14px; ${i === q.answer ? "color:#059669; font-weight:700;" : ""}">
+              (${letters[i]}) ${escapeHtml(o)} ${i === q.answer ? "✓" : ""}
+            </span>
+          `).join("")}
+        </div>
+        <div style="background:#fffbeb; border-left:3px solid #f59e0b; padding:7px 10px; font-size:13px; color:#78350f;">
+          <strong>Correct Answer: (${letters[q.answer]}) ${escapeHtml(q.options[q.answer])}</strong> — ${escapeHtml(q.explanation)}
+        </div>
+      </div>
+    `).join("");
+
+    const fullHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Solve Sheet - ${EXAM_TOPIC} | Academia Platform</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 24px auto; padding: 0 16px; color: #0f172a; }
+    .header { background: #1e1b4b; color: #fff; padding: 18px 22px; border-radius: 12px; margin-bottom: 20px; }
+    .header h1 { margin: 0 0 4px; font-size: 22px; color: #fbbf24; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Academia Platform &amp; Edu Bridge</h1>
+    <div>Official Solve Sheet • Topic: <strong>${EXAM_TOPIC}</strong> • Total Marks: 25</div>
+  </div>
+  ${itemsHtml}
+</body>
+</html>`;
+
+    const blob = new Blob([fullHtml], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `Academia_Platform_${EXAM_TOPIC}_Solve_Sheet.html`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+</script>
+
+</body>
+</html>
